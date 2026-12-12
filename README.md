@@ -1,3 +1,8 @@
+> **Read-only archive.** MiniPdf development has moved to
+> [Luovell](https://github.com/mini-software/Luovell). Please open new issues
+> and pull requests there. This repository retains its original history,
+> releases, and existing discussions.
+
 <div align="center">
 
 **Office-to-PDF conversion for .NET.**
@@ -11,9 +16,9 @@
 
 English | <a href="documents/README.zh-CN.md">简体中文</a> | <a href="documents/README.zh-TW.md">繁體中文</a> | <a href="documents/README.ja.md">日本語</a> | <a href="documents/README.ko.md">한국어</a> | <a href="documents/README.it.md">Italiano</a> | <a href="documents/README.fr.md">Français</a>
 
-**[Online Demo](https://mini-software.github.io/MiniPdf/)** · **[Releases](https://github.com/mini-software/MiniPdf/releases)** · **[Report an issue](https://github.com/mini-software/MiniPdf/issues)**
+**[Online Demo](https://mini-software.github.io/MiniPdf/)** · **[Releases](https://github.com/mini-software/MiniPdf/releases)** · **[Report an issue in Luovell](https://github.com/mini-software/Luovell/issues)**
 
-Contributions are welcome. See [Contributing](#quick-contribution).
+For new contributions, see the [Luovell repository](https://github.com/mini-software/Luovell).
 
 </div>
 
