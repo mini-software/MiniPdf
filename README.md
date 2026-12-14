@@ -1,7 +1,10 @@
-> **Read-only archive.** MiniPdf development has moved to
-> [Luovell](https://github.com/mini-software/Luovell). Please open new issues
-> and pull requests there. This repository retains its original history,
-> releases, and existing discussions.
+# Migration notice: This repository is no longer maintained
+
+**[Go to Luovell on GitHub](https://github.com/mini-software/Luovell)**
+
+As Luovell joins the Apache Incubator, active development of MiniPdf continues in Luovell. Please report issues and contribute there. This archive retains its original history, releases, and discussions. The original documentation remains below for reference.
+
+---
 
 <div align="center">
 
